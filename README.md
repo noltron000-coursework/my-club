@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 1. Get an event by ID.
 	- `Event.objects.get(id=1)`
 1. Get an event by name.
